@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!-- 共有されたときの絵(public/assets/og.png)の元。1200×630 で撮る。撮り方は CLAUDE.md -->
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112..125,900&family=Zen+Kaku+Gothic+New:wght@900&display=swap">
+<style>
+body { margin: 0; width: 1200px; height: 630px; background: #f6f1e7; color: #1b1640; display: flex; align-items: center; justify-content: space-between; padding: 0 90px; box-sizing: border-box; font-family: "Archivo", sans-serif; font-weight: 900; }
+h1 { margin: 0; font-size: 84px; font-stretch: 112%; line-height: 1.02; letter-spacing: -.02em; }
+p { margin: 26px 0 0; font-family: "Zen Kaku Gothic New", sans-serif; font-size: 40px; }
+small { display: block; margin-top: 34px; font-size: 26px; font-stretch: 125%; color: #3b2f8f; }
+/* アイコンと同じ形: 円を上下に切ってずらし、中に波形の棒5本 */
+svg { width: 430px; height: 430px; margin-right: 10px; }
+</style></head>
+<body>
+<div><h1>Audio<br>Shift</h1><p>どんな音声も、好きな形式に。</p><small>Any audio, any format.</small></div>
+<svg viewBox="110 110 804 804" aria-hidden="true">
+<defs>
+<clipPath id="t"><rect width="1024" height="501"/></clipPath><clipPath id="u"><rect y="523" width="1024" height="501"/></clipPath>
+<g id="bars" fill="#f6f1e7"><rect x="274" y="427" width="60" height="170" rx="30"/><rect x="378" y="347" width="60" height="330" rx="30"/><rect x="482" y="387" width="60" height="250" rx="30"/><rect x="586" y="297" width="60" height="430" rx="30"/><rect x="690" y="407" width="60" height="210" rx="30"/></g>
+</defs>
+<g clip-path="url(#t)"><g transform="translate(46 0)"><circle cx="512" cy="512" r="344" fill="#f2b233"/><use href="#bars"/></g></g>
+<g clip-path="url(#u)"><g transform="translate(-46 0)"><circle cx="512" cy="512" r="344" fill="#3b2f8f"/><use href="#bars"/></g></g>
+</svg>
+</body></html>

@@ -1,0 +1,140 @@
+import type { Dict } from './types';
+
+export const en: Dict = {
+	langName: 'English',
+	meta: {
+		home: {
+			title: 'Audio Shift — Any audio, any format',
+			description: 'Audio Shift is an iPhone app that converts audio files to another format, as many as you like at once. MP3, M4A, WAV, FLAC, AIFF, Opus, OGG, WMA and more, plus audio taken from videos. Everything is converted on your iPhone, and your audio is never sent anywhere.',
+		},
+		help: {
+			title: 'Help — Audio Shift',
+			description: 'How to use Audio Shift: choosing audio, formats and quality, where to save, converting in batches, originals and the Trash, history, and purchases.',
+		},
+		privacy: {
+			title: 'Privacy Policy — Audio Shift',
+			description: 'How Audio Shift handles information. Everything is converted on your iPhone. Neither your audio nor your usage data is sent anywhere.',
+		},
+		terms: {
+			title: 'Terms of Use — Audio Shift',
+			description: 'The terms for using Audio Shift: conditions of use, the purchase, how original files are handled, and disclaimers.',
+		},
+	},
+	common: {
+		help: 'Help',
+		privacy: 'Privacy Policy',
+		terms: 'Terms of Use',
+		contact: 'Contact',
+		storeBadgeAlt: 'Download on the App Store',
+		comingSoon: 'Coming soon to the App Store',
+		footnote: 'For iPhone, iOS 18 or later · Developed by hasecom',
+	},
+	hero: {
+		title: ['Any audio,', 'any format.'],
+		titleJoiner: ' ',
+		lead: 'Audio Shift is an iPhone app that converts audio files to another format. Music, recordings and voice memos, lectures and podcasts, the sound from a video, as many as you like in one go. Everything is converted on your iPhone.',
+		availability: 'For iPhone · 3 files free',
+		points: ['Convert as many as you like', 'Audio never leaves your iPhone', 'No subscription'],
+		artLabel: 'A circle whose top half shows the source format and bottom half the target format, cycling through combinations',
+	},
+	steps: {
+		title: 'Choose, pick, convert',
+		lead: 'There are no complicated settings. When in doubt, just go with MP3.',
+		items: [
+			{ title: 'Choose audio', body: 'From the Files app, a whole folder, or a video in Photos. Audio on iCloud Drive or an external drive works too.' },
+			{ title: 'Pick a format', body: 'Choose the format to convert to and where to save. MP3 is recommended, as it plays on almost any device or app.' },
+			{ title: 'Convert them all', body: 'Files are converted in order from the top. When it’s done, you can open the save location and play them right in the app.' },
+		],
+	},
+	features: {
+		title: 'Just conversion, done carefully',
+		lead: 'Rather than adding more features, we focused on making conversion trouble-free.',
+		items: [
+			{
+				id: 'batch', art: 'batch', kicker: 'In batches',
+				title: 'As many as you like, all at once',
+				body: 'Audio in different formats can be chosen together. Choose a folder and every audio file inside is added to the list.',
+				points: ['Audio that can be used as it is isn’t re-encoded: no quality loss, and very fast', 'Choose a video and only its audio is taken out and converted', 'Tags such as title and artist are carried over', 'See the approximate size after converting before you start'],
+			},
+			{
+				id: 'background', art: 'background', kicker: 'No waiting',
+				title: 'Keeps going while you use other apps',
+				body: 'You don’t have to keep the screen open while a whole album converts. Progress also appears on the Lock Screen.',
+				points: ['Retry only the files that failed or were canceled', 'If only saving failed, it saves again without converting again'],
+				note: 'Continuing while you use other apps requires iOS 26 or later. On earlier versions of iOS, keep the app open until converting finishes.',
+			},
+			{
+				id: 'keep', art: 'keep', kicker: 'Nothing lost',
+				title: 'Your originals are not deleted',
+				body: 'If you want originals out of the way after converting, they are only moved to the Trash inside the app. You can put them back at any time.',
+				points: ['Only audio files stored on your iPhone are moved to the Trash. Files on iCloud, network locations, or external drives are always kept', 'When audio is taken from a video, the original video is always kept', 'History shows where each converted file is', 'Files with the same name are never overwritten; a number is added instead'],
+			},
+			{
+				id: 'device', art: 'device', kicker: 'Stays with you',
+				title: 'Converted on your iPhone only',
+				body: 'This is not an app that uploads your audio to a server to convert it. It works with no connection, and meeting recordings or voice memos never leave your hands.',
+				points: ['No account to create', 'No ads, no usage tracking', 'The only connection is to the App Store, to confirm purchases'],
+			},
+		],
+		art: {
+			selected: '3 files', convertTo: 'Convert To', lossless: 'Repackage only', convertAll: 'Convert All 3',
+			lockTime: '9:41', converting: 'Converting Audio', progress: '2 of 3', continues: 'Continues while you use other apps.',
+			history: 'History', trash: 'Trash', restore: 'Put Back', savedIn: 'On My iPhone › Audio Shift',
+			onDevice: 'Converted on this iPhone', sent: 'Audio sent out', sentValue: '0', account: 'Account', accountValue: 'Not needed', ads: 'Ads', adsValue: 'None',
+		},
+	},
+	formats: {
+		title: 'Supported formats',
+		lead: 'From any format it can read, to any format it can write.',
+		fromTitle: 'Audio it can read',
+		fromVideoTitle: 'Take the audio from a video',
+		toTitle: 'Formats to convert to',
+		to: [
+			{ icon: 'waveform', title: 'Compressed (smaller files)', items: ['MP3', 'M4A (AAC)', 'Opus', 'OGG', 'WMA', 'AC3'] },
+			{ icon: 'music.note', title: 'Lossless and uncompressed (no quality loss)', items: ['FLAC', 'M4A (Apple Lossless)', 'WAV', 'AIFF'] },
+		],
+		notes: [
+			'Many formats beyond those listed here can be read. OGG uses Vorbis, and AC3 keeps 5.1 surround.',
+			'Quality (Small, Standard, High) can be chosen only for compressed formats.',
+			'Artwork (cover images) is not carried over. AC3 can’t hold tags, so titles and the like are not kept either.',
+			'Copy-protected (DRM) audio can’t be converted.',
+		],
+	},
+	gallery: { title: 'Screens', lead: 'The screens shown on the App Store. Swipe sideways to see more.', captions: [] },
+	pricing: {
+		title: '3 files free. Then pay once',
+		lead: 'First make sure your own audio converts properly. The free version has every feature.',
+		free: { name: 'Free', price: '$0', tagline: 'Convert up to 3 files', items: ['Every format and every feature', 'Only successful conversions are counted', 'Failed or canceled ones don’t count'] },
+		paid: { name: 'Unlimited', price: '$6.99', note: 'one-time', tagline: 'Pay once, use forever', items: ['No limit on how many files you convert', 'No subscription', 'Works on any iPhone with the same Apple Account'] },
+		footnote: 'Price shown is for the U.S. App Store and varies by country or region (¥500 in Japan).',
+		cta: 'Start with 3 free files',
+	},
+	limits: {
+		title: 'What it doesn’t do',
+		lead: 'A few things to know before you install.',
+		items: [
+			{ title: 'It doesn’t download music or videos', body: 'There is no feature for saving music or videos from websites or streaming services. It converts audio you already have.' },
+			{ title: 'It can’t convert protected audio', body: 'Copy-protected (DRM) audio, such as Apple Music songs or purchased songs with protection, can’t be converted.' },
+			{ title: 'Artwork is not carried over', body: 'Tags such as title and artist are carried over, but artwork (the cover image) is not included in the converted file.' },
+			{ title: 'Some files can’t be converted', body: 'Damaged files, or audio in an unusual codec, may not convert. You can check with your 3 free files first.' },
+			{ title: 'It isn’t an editor', body: 'There is no trimming, joining, or volume adjustment. It changes only the format and quality.' },
+			{ title: 'It’s for iPhone only', body: 'Works on iPhone with iOS 18 or later. Not for iPad or Mac.' },
+		],
+	},
+	help: {
+		title: 'Help',
+		lead: 'How to use Audio Shift. If you can’t find what you’re looking for, please contact us.',
+		searchLabel: 'Search help',
+		searchPlaceholder: 'e.g. save location, Trash, MP3',
+		tocLabel: 'Categories',
+		backToTop: 'Audio Shift home',
+		failed: 'Help couldn’t be loaded. Wait a moment, then open this page again.',
+		preparing: 'Help is being prepared. If you need a hand, please contact us.',
+		none: (q) => `No articles match “${q}”. Try different words, or contact us.`,
+		count: (n) => (n === 1 ? '1 article' : `${n} articles`),
+		articleTitle: (title) => `${title} — Audio Shift Help`,
+		crumbsLabel: 'You are here',
+		more: (category) => `More in ${category}`,
+		missing: 'This article couldn’t be found. Look for it from Help above, or contact us.',
+	},
+};

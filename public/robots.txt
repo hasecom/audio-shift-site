@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hasecom.github.io/audio-shift-site/sitemap.xml
