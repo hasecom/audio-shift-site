@@ -21,7 +21,7 @@ export const asset = (path: string) => `${BASE}assets/${path}`;
 export const SERVICE = 'audioshift';
 
 /** App Store の ID(`id` から始まる)。公開するまでは null で、バッジの代わりに「近日公開」が出る */
-const APP_STORE_ID: string | null = null;
+const APP_STORE_ID: string | null = 'id6852390637';
 
 /** 日本語は日本のストア、英語は国を付けず、見る人の国のストアを開く。公開前は null */
 export const appStoreUrl = (lang: Lang) => (APP_STORE_ID === null

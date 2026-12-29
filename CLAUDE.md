@@ -87,6 +87,6 @@ npm test           # vitest(Markdown・検索・ページと <head>)
 - `main` に入ると GitHub Actions(`.github/workflows/deploy.yml`)がビルドして Pages に出す。PR ではビルドとテストだけ
 - 作業は `main` からブランチを切って PR を出す
 - App Store Connect に入れる URL: プライバシーポリシー `…/audio-shift-site/privacy/`(英語は `/en/privacy/`)、サポート `…/help/`、マーケティングはトップ
-- アプリを公開したら `src/site.ts` の `APP_STORE_ID` を入れる(「App Store で近日公開」がバッジに変わる)
+- アプリは 2026-12-28 に公開済み。`src/site.ts` の `APP_STORE_ID` を入れてある
 - App Store 用の画像を出すとき: 720 幅の WebP を `public/assets/store/{ja,en}/01.webp…` に置き、`STORE_SHOT_COUNT` を枚数に、`gallery.captions` を同じ数にする
 - CMS(haseth-api-cms)の「アプリのヘルプ」「固定ページ」に Audio Shift(`audioshift`)の選択肢が出るまでは、ヘルプは `docs/audioshift-help.json`、プライバシーポリシーと利用規約は `docs/*.md` の原稿が出る。ヘルプの原稿を直すときは `docs/make-help.py` を直して `python3 docs/make-help.py > docs/audioshift-help.json`
